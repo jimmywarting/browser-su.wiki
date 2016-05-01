@@ -5,7 +5,7 @@ When you dismiss a request in chrome it will appear in the url like if it where 
 su.query({
     name: 'geolocation'
 }).then(status => {
-    console.log(status) // {state: 'granted|prompt|denied|unknown', onchange: null}
+    console.log(status) // {state, onchange}
 })
 
 su.request({
