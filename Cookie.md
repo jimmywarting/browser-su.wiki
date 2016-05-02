@@ -1,3 +1,7 @@
+Request Will parse document.cookie and return as objekt it will reject if cookies are disabled.
+
+Watching for cookie state change is possible but not implemented yet. Mention it in a issue can make it higer priority.
+
 ### Syntax 
 ```javascript
 su.query({
