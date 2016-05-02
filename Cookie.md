@@ -8,7 +8,7 @@ It will create & remove a iframe When querying third party cookie make sure CSP 
 ```javascript
 su.query({
     name: 'cookie',
-    thirdParty: false // optional, detect if third party cookie is enabled
+    thirdParty: false // set to true to detect if third party cookie is enabled
 }).then(status => {
     console.log(status) // {state, onchange}
 })
