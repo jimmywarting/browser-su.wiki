@@ -13,7 +13,7 @@ su.query({
 su.request({
     name: 'screen'
 }).then(stream => {
-    console.log(Geoposition)
+    console.log(stream)
 } err => {
     console.log(err) 
 })
