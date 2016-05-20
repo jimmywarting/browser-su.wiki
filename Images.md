@@ -8,6 +8,7 @@ su.query({
     console.log(permission) // {state, onchange}
     console.log(permission.permission) // granted or denied
 })
+```
 
 ### Exceptions
 
