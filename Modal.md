@@ -34,5 +34,5 @@ su.request({
 | name                    | message                                |
 |-------------------------|----------------------------------------|
 | RequestDeniedError      | User blocked access to modal           |
-
+| RequestDismissedError   | User dismissed access to modal         |
 
