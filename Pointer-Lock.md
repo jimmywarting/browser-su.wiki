@@ -3,8 +3,7 @@ Checking if pointer lock was a success is not so trivial task. you need to liste
 ### Syntax 
 ```javascript
 su.query({
-    name: 'pointerlock',
-    element: DomElm // required
+    name: 'pointerlock'
 }).then(status => {
     console.log(status) // {state, onchange}
 })
