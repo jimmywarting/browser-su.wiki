@@ -1,4 +1,4 @@
-Tests if you can use key value storage (blocked if private mode or cookie is disabled) and calculate used storage. Nothing you can ask permission for.
+Tests if you can use key value storage (sometimes blocked in private mode or cookie is disabled) and calculate used storage. Nothing you can ask permission for.
 
 ### Syntax 
 ```javascript
