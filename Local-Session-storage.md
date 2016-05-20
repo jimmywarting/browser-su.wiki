@@ -5,8 +5,7 @@ Tests if you can use key value storage (sometimes blocked in private mode or coo
 su.query({
     name: 'localStorage' // or sessionStorage
 }).then(status => {
-    console.log(status) // {state, onchange}
-    console.log(status.used) // Bytes used
+    console.log(status) // {state, onchange, used}
 })
 ```
 
