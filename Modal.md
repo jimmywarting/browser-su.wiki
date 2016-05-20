@@ -1,4 +1,4 @@
-Why is there a permission for modals? Well, the user can block modals in two ways
+Why is there a permission for modals? Well, the user can block modal's in two ways so, you kind of need a permission for it so it falls in to this library
 
 1. If you spam them a lot
 2. Or if it runs in a sandboxed iframe (this can sometimes be checked before trying out a modal first)
