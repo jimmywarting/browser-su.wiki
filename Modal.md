@@ -1,9 +1,9 @@
 Why is there a permission for modals? Well, the user can block modal's in two ways so, you kind of need a permission for it so it falls in to this library
 
 1. If you spam them a lot
-2. Or if it runs in a sandboxed iframe (this can sometimes be checked before trying out a modal first)
+2. Or if it runs in a sandboxed iframe
 
-We detect if this are blocked by checking if the code runtime was halted, if it continues instantly then there is no way a user could have read it - therefor it must be blocked
+We detect if this are blocked by checking if the code runtime was halted or if it has a sandbox restriction (not every time we can be sure of it). If it continues instantly then there is no way a user could have read it - therefor it must be blocked
 A user can also dismiss a prompt dialog so we throw a RequestDismissedError then
 
 ### Syntax 
