@@ -5,14 +5,14 @@ It can also be blocked by disabled cookie or private mode [caniuse#2505](https:/
 ```javascript
 su.query({
     name: 'indexedDB',
-    storage: undefined // persistent or temporary (only for Firefox)
+    storage: undefined // (optional) persistent or temporary (only for Firefox)
 }).then(status => {
     console.log(status) // {state, onchange}
 })
 
 su.request({
     name: 'indexedDB',
-    storage: undefined // persistent or temporary (only for Firefox)
+    storage: undefined // (optional) persistent or temporary (only for Firefox)
 }).then(result => {
     // got into fullscreen
 } err => {
